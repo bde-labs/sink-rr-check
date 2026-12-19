@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sink-rr-check"
+version = "0.1.0"
+description = "Check one saved SINK presentation line: two coding octets and base64 data."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["dns", "sink", "base64", "presentation", "coding", "checker"]
+
+[project.scripts]
+sink-rr-check = "sink_rr_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/sink-rr-check"
+Issues = "https://github.com/bde-labs/sink-rr-check/issues"
+
+[tool.setuptools]
+packages = ["sink_rr_check"]
